@@ -1,4 +1,13 @@
 Welcome to the Social_Justice_Chicago wiki! 
-:This page will hold articles about different kinds of social injustices in Chicago.
- = Housing = 
-: [https://www.thedailybeast.com/how-we-built-the-ghettos "How We Built Ghettos"]
+: This page will hold articles about the different kind of social injustices in Chicago.
+Housing  
+* [https://www.thedailybeast.com/how-we-built-the-ghettos How We Built Ghettos]
+* [https://www.chipublib.org/housing/ Housing and Race in Chicago: A Raisin in the Sun background]
+Criminal Sentencing
+* [https://www.vox.com/2014/7/1/5850830/war-on-drugs-racist-minorities Everyone does drugs, but only minorities arepunished for it.]
+Environmental Issues
+* [https://www.epa.gov/il/environmental-issues-southeast-chicago EPA:Environmental Issues in Southeast Chicago]
+* [https://www.epa.gov/il/environmental-issues-chicagos-little-village-pilsen-neighborhoods EPA: Environmental Issues in Chicago's Little Village & Pilsen Neighborhoods] 
+* [https://abcnews.go.com/Politics/epa-targets-east-chicago-contaminated-superfund-sites-development/story?id=52380486 EPA targets East Chicago, other contaminated Superfund sites for development]
+Segregation History 
+* [http://www.chicagomag.com/Chicago-Magazine/The-312/June-2012/The-Early-History-of-Segregation-in-Chicago/ The Early History of Segregation in Chicago]
